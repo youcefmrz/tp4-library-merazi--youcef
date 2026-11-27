@@ -1,0 +1,1 @@
+PlantUML PNG exports were not generated because PlantUML is not installed in this environment. Open each .puml file in VS Code with the PlantUML extension and choose Export Current Diagram > PNG.
